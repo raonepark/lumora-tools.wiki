@@ -3,7 +3,7 @@
 - [x] PNG ↔ JPG 변환기
 - [x] PNG/JPG → ICO 변환기
 - [x] PDF → 이미지 변환기
-- [ ] 이미지 → PDF 변환기 (멀티 이미지 → 하나의 PDF)
+- [x] 이미지 → PDF 변환기 (멀티 이미지 → 하나의 PDF)
 - [ ] HEIC ↔ JPG 변환기
 - [ ] WebP 변환기 (PNG/JPG ↔ WebP)
 - [ ] 이미지 압축기 (용량 줄이기)
